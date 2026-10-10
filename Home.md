@@ -1,4 +1,4 @@
-# 1. Vecteur d'attaque
+# 1. Analyse de la cible
 
 en se connectant au port USB nous apprenons qu'elle n'est pas le point d'entré de la cible. Afin de trouver ce point d'accès on procède au désassemblage du firmware à l'aide d'objdump. 
 
@@ -17,3 +17,9 @@ En accedant a la section data:
 - Nous retrouvons le mot de passe
 - Le message nous indiquant que l'accès principale n'est pas le bon
 - une indication sur le baudrate
+
+Il est intéressant de noté que le mot de passe est trouvé des cette première étape même si ce n'était pas l'objectif attendu, ce point sera approfondi dans les contre-mesures a mettre en place.
+
+# 2. Mise en oeuvre de l'attaque
+
+# 3. Evaluation et contre-mesures
