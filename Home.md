@@ -80,6 +80,9 @@ Voici un aperçu du résultat obtenu pour le premier caractère:
 
 # 3. Évaluation et Contre-mesures
 
+<img width="631" height="351" alt="Diagramme sans nom drawio" src="https://github.com/user-attachments/assets/3a21218d-8649-482b-a6df-63d8ceb1a629" />
+
+
 ## 3.1 Score
 L'évaluation de la criticité de la faille via la norme **CVSS v3.1** donne les résultats suivants :
 
