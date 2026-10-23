@@ -39,6 +39,7 @@ Note : Le signal de trigger a été déplacé sur la broche 19 (correspondant à
 Pour cette attaque, nous appliquons la méthode d'analyse de puissance Single Power Analysis (SPA). La vulnérabilité exploitée réside dans la fuite d'informations que nous obtenons lors de la comparaison entre les caractères du mot de passe entré et ceux du mot de passe stocké.
 
 Nous envoyons un message quelconque ("abcd") afin de tester la communication et de démontrer la possibilité d'analyser la consommation électrique:
+
 <img width="547" height="388" alt="image" src="https://github.com/user-attachments/assets/745c0fc1-3d87-415a-a8c7-662b7ff5b900" />
 
 ### Algorithme de l'attaque SPA (Single Power Analysis)
@@ -98,5 +99,5 @@ Pour entraver cette attaque nous pouvons appliquer les quelques contre-mesures s
 * **Hachage sécurisé :** Le mot de passe ne doit pas être stocké en clair dans le binaire du microcontrôleur. On doit sauvegarder le hachage du mot de passe, puis comparer le hachage de la saisie utilisateur avec la valeur enregistrée.
 
 
-
+---
 > *Note : Afin de formaliser la rédaction de ce rapport et le développement des scripts d'automatisation associés, j'ai eu recours à l'assistance d'un outil d'intelligence artificielle.*
