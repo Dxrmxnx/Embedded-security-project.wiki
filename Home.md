@@ -23,3 +23,13 @@ Il est intéressant de noté que le mot de passe est trouvé des cette première
 # 2. Mise en oeuvre de l'attaque
 
 # 3. Evaluation et contre-mesures
+
+
+
+| Fonction | Côté Cible (STM32F0) | Côté ChipWhisperer-Nano |
+| :--- | :--- | :--- |
+| **Alimentation** | VCC / GND | Sorties d'alimentation CW-Nano[cite: 1, 2] |
+| **Horloge** | Entrée d'horloge | `scope.io.clkout` (7.5 MHz)[cite: 1, 3] |
+| **UART TX** | Pin 10 (SoftwareSerial)[cite: 4] | Réception (`RX`) |
+| **UART RX** | Pin 11 (SoftwareSerial)[cite: 4] | Transmission (`TX`) |
+| **Trigger** | Pin 13 (Sortie / Output)[cite: 4] | Entrée Trigger (`TIO4`)[cite: 1] |
